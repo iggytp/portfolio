@@ -25,6 +25,15 @@ Las imágenes Open Graph son:
 - `og-sobremi.jpg`
 - `og-contacto.jpg`
 
+## Estilos
+
+Las cuatro páginas comparten `css/style.css`. La tipografía principal es Roboto, con Arial y `sans-serif` como respaldo. El diseño es mobile first: 48rem activa dos columnas en proyectos, 64rem distribuye el formulario y 80rem activa tres columnas en proyectos.
+
+La paleta cumple contraste AA para texto, enlaces y botones:
+
+- **Claro:** fondo `#f4f7fb`, texto `#172033` (15,14:1), superficie `#ffffff` (16,27:1 con el texto), primario/enlaces `#17436b` (9,53:1 sobre el fondo), hover `#0e304f` (12,57:1), botón con texto `#ffffff` (10,24:1), acento `#8a5200` (5,94:1) y error `#b42318` (6,57:1 sobre superficie).
+- **Oscuro:** fondo `#111827`, texto `#e8edf5` (15,09:1), superficie `#1c2738` (12,79:1 con el texto), primario/enlaces `#a7d2ff` (11,24:1 sobre el fondo), hover `#d2e7ff` (14,04:1), botón con texto `#132033` (10,38:1), acento `#ffd166` (12,30:1) y error `#ffb4ab` (8,86:1 sobre superficie).
+
 ## Fuentes multimedia
 
 - **Vídeo de la página «Sobre mí»:** [¿Qué es el Machine Learning? — YouTube](https://www.youtube.com/watch?v=HcqpanDadyQ). El vídeo está incrustado en `sobre-mi.html` mediante un `iframe`.
