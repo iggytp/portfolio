@@ -27,7 +27,7 @@ Las imágenes Open Graph son:
 
 ## Estilos
 
-Las cuatro páginas comparten `css/style.css`. La tipografía principal es Roboto, con Arial y `sans-serif` como respaldo. El diseño es mobile first: 48rem activa dos columnas en proyectos, 64rem distribuye el formulario y 80rem activa tres columnas en proyectos.
+Las cuatro páginas comparten `css/style.css`. La tipografía principal es Roboto, con Arial y `sans-serif` como respaldo. El diseño es mobile first: 48rem activa dos columnas en proyectos y 64rem distribuye el formulario y activa tres columnas en proyectos.
 
 La paleta cumple contraste AA para texto, enlaces y botones:
 
