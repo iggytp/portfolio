@@ -15,6 +15,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap">
   <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
 </head>
 <body>
   <a class="enlace-salto" href="#contenido">Saltar al contenido</a>
@@ -35,21 +36,24 @@
         <li><a href="contacto.html" aria-current="page">Contacto</a></li>
         </ul>
       </nav>
+      <button id="btn-tema" class="btn-tema" type="button" aria-pressed="false">Cambiar a modo oscuro</button>
     </div>
   </header>
 
   <main id="contenido" class="contenedor principal principal--contacto" tabindex="-1">
     <h1 class="contacto__titulo">Contacto</h1>
     
-    <form class="formulario" method="post" action="#">
+    <form id="form-contacto" class="formulario" novalidate>
       <fieldset class="formulario__datos">
         <legend>Tus datos</legend>
         
         <label class="formulario__etiqueta formulario__etiqueta--obligatoria" for="nombre">Nombre</label>
-        <input type="text" id="nombre" name="nombre" required minlength="2" maxlength="60" autocomplete="name">
+        <input type="text" id="nombre" name="nombre" required minlength="2" maxlength="60" autocomplete="name" aria-describedby="error-nombre">
+        <p id="error-nombre" class="mensaje-error" aria-live="polite"></p>
         
         <label class="formulario__etiqueta formulario__etiqueta--obligatoria" for="email">Email</label>
-        <input type="email" id="email" name="email" required autocomplete="email">
+        <input type="email" id="email" name="email" required autocomplete="email" aria-describedby="error-email">
+        <p id="error-email" class="mensaje-error" aria-live="polite"></p>
         
         <label class="formulario__etiqueta" for="empresa">Empresa u organización (opcional)</label>
         <input type="text" id="empresa" name="empresa" autocomplete="organization">
@@ -59,7 +63,7 @@
         <legend>Tu proyecto</legend>
         
         <label class="formulario__etiqueta formulario__etiqueta--obligatoria" for="tipo-proyecto">Tipo de proyecto</label>
-        <select id="tipo-proyecto" name="tipo_proyecto" required>
+        <select id="tipo-proyecto" name="tipo_proyecto" required aria-describedby="error-tipo-proyecto">
           <option value="">Elige un tipo</option>
           <optgroup label="Web">
             <option value="web-corporativa">Web Corporativa</option>
@@ -74,6 +78,7 @@
             <option value="otro">Otro</option>
           </optgroup>
         </select>
+        <p id="error-tipo-proyecto" class="mensaje-error" aria-live="polite"></p>
 
         <fieldset class="formulario__opciones">
           <legend>Modalidad del proyecto</legend>
@@ -100,11 +105,13 @@
         </fieldset>
 
         <label class="formulario__etiqueta formulario__etiqueta--obligatoria" for="fecha-inicio">Fecha de inicio</label>
-        <input type="date" id="fecha-inicio" name="fecha_inicio" required min="2026-10-30">
+        <input type="date" id="fecha-inicio" name="fecha_inicio" required min="2026-10-30" aria-describedby="error-fecha-inicio">
+        <p id="error-fecha-inicio" class="mensaje-error" aria-live="polite"></p>
 
         <label class="formulario__etiqueta formulario__etiqueta--obligatoria" for="mensaje">Mensaje</label>
         <p id="ayuda-mensaje">Cuéntame qué necesitas y para cuándo</p>
-        <textarea id="mensaje" name="mensaje" required maxlength="500" rows="5" aria-describedby="ayuda-mensaje"></textarea>
+        <textarea id="mensaje" name="mensaje" required minlength="20" maxlength="500" rows="5" aria-describedby="ayuda-mensaje error-mensaje"></textarea>
+        <p id="error-mensaje" class="mensaje-error" aria-live="polite"></p>
       </fieldset>
 
       <fieldset class="formulario__respuesta">
@@ -120,18 +127,21 @@
         </fieldset>
 
         <label for="telefono">Teléfono (opcional)</label>
-        <input type="tel" id="telefono" name="telefono" pattern="[6-9][0-9]{8}" title="Nueve cifras, sin espacios ni prefijo +34, que empiecen por 6, 7, 8 o 9" autocomplete="tel">
+        <input type="tel" id="telefono" name="telefono" pattern="[6-9][0-9]{8}" title="Nueve cifras, sin espacios ni prefijo +34, que empiecen por 6, 7, 8 o 9" autocomplete="tel" aria-describedby="error-telefono">
+        <p id="error-telefono" class="mensaje-error" aria-live="polite"></p>
 
         <div class="formulario__privacidad">
-          <input type="checkbox" id="privacidad" name="privacidad" required>
+          <input type="checkbox" id="privacidad" name="privacidad" required aria-describedby="error-privacidad">
           <label class="formulario__etiqueta formulario__etiqueta--obligatoria" for="privacidad">Acepto la política de privacidad</label>
         </div>
+        <p id="error-privacidad" class="mensaje-error" aria-live="polite"></p>
       </fieldset>
 
       <div class="formulario__acciones">
         <button type="submit">Enviar mensaje</button>
         <button type="reset">Borrar</button>
       </div>
+      <p id="estado-formulario" class="estado-formulario" role="status" aria-live="polite"></p>
     </form>
   </main>
 

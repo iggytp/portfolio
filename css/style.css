@@ -1,6 +1,6 @@
 /* 1. Variables */
 :root {
-  color-scheme: light dark;
+  color-scheme: light;
   --color-fondo: #f4f7fb;
   --color-superficie: #ffffff;
   --color-texto: #172033;
@@ -14,6 +14,23 @@
   --radio: 1rem;
   --espacio: 1.25rem;
   --sombra: 0 0.5rem 1.5rem rgba(15, 35, 60, 0.1);
+}
+
+:root.oscuro {
+  color-scheme: dark;
+  --color-fondo: #111827;
+  --color-superficie: #1c2738;
+  --color-texto: #e8edf5;
+  --color-primario: #a7d2ff;
+  --color-primario-hover: #d2e7ff;
+  --color-primario-contraste: #132033;
+  --color-acento: #ffd166;
+  --color-borde: #46546a;
+  --color-error: #ffb4ab;
+}
+
+:root.claro {
+  color-scheme: light;
 }
 
 /* 2. Base */
@@ -177,6 +194,31 @@ summary:focus-visible {
   text-decoration: none;
 }
 
+.btn-tema,
+.filtros-proyectos button {
+  min-height: 2.5rem;
+  padding: 0.45rem 0.8rem;
+  border: 1px solid var(--color-primario);
+  border-radius: 999px;
+  background-color: var(--color-superficie);
+  color: var(--color-primario);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.btn-tema:hover,
+.filtros-proyectos button:hover,
+.filtros-proyectos button[aria-pressed="true"] {
+  background-color: var(--color-primario);
+  color: var(--color-primario-contraste);
+}
+
+.filtros-proyectos button:disabled {
+  cursor: wait;
+  opacity: 0.65;
+}
+
 .principal {
   padding-block: 2rem 3rem;
 }
@@ -270,6 +312,43 @@ summary:focus-visible {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
   gap: var(--espacio);
+}
+
+.filtros-proyectos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-block: 1.5rem 0.75rem;
+}
+
+.tarjeta-proyecto.destacada {
+  border-color: var(--color-acento);
+  box-shadow: 0 0 0 2px var(--color-acento), var(--sombra);
+}
+
+.tarjeta-proyecto .proyecto-anio {
+  color: var(--color-primario);
+  font-weight: 700;
+}
+
+.mensaje-error {
+  margin-block: 0;
+  color: var(--color-error);
+  font-weight: 700;
+}
+
+.mensaje-error:empty,
+.estado-formulario:empty {
+  display: none;
+}
+
+.estado-formulario {
+  font-weight: 700;
+}
+
+.formulario [aria-invalid="true"] {
+  border-color: var(--color-error);
+  box-shadow: 0 0 0 1px var(--color-error);
 }
 
 .rejilla-proyectos > h2 {
@@ -773,7 +852,8 @@ summary:focus-visible {
 }
 
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not(.claro) {
+    color-scheme: dark;
     --color-fondo: #111827;
     --color-superficie: #1c2738;
     --color-texto: #e8edf5;

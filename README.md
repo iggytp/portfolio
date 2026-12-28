@@ -10,7 +10,7 @@
 El portfolio está formado por cuatro páginas HTML:
 
 - **`index.html` — Inicio:** presentación personal y profesional, perfil como graduado en Ingeniería Matemática Aplicada al Análisis de Datos y estudiante de Ingeniería Informática, habilidades técnicas, formación académica, proyectos destacados y disponibilidad.
-- **`proyectos.html` — Proyectos:** recopilación de siete proyectos relacionados con análisis de datos y Machine Learning, modelado de energía solar en Aruba, predicción de mercados financieros, pipelines de datos geográficos y dashboards desarrollados en el entorno profesional de Civitatis, simulación de circuitos con NI Multisim y prototipado UI/UX con Penpot.
+- **`proyectos.html` — Proyectos:** recopilación de ocho proyectos relacionados con análisis de datos y Machine Learning, modelado de energía solar en Aruba, predicción de mercados financieros, pipelines de datos geográficos y dashboards desarrollados en el entorno profesional de Civitatis, simulación de circuitos con NI Multisim, prototipado UI/UX con Penpot y desarrollo de este portfolio interactivo.
 - **`sobre-mi.html` — Sobre mí:** trayectoria personal y académica, cita de Grace Hopper, línea de tiempo con hitos formativos y profesionales, vídeo introductorio sobre Machine Learning, preguntas frecuentes y nivel técnico en Python, SQL y Docker.
 - **`contacto.html` — Contacto:** formulario HTML para plantear consultas o proyectos, con campos de contacto, tipo y modalidad del proyecto, servicios solicitados y mensaje. También incluye enlaces al correo electrónico, GitHub y LinkedIn.
 
@@ -46,4 +46,11 @@ El sitio está publicado mediante GitHub Pages en la siguiente dirección:
 [https://iggytp.github.io/portfolio/](https://iggytp.github.io/portfolio/)
 
 Las páginas se encuentran en la raíz del repositorio para que `index.html` sea el punto de entrada del sitio. Las imágenes y demás recursos se cargan desde la carpeta `img/`.
+
+## JavaScript
+
+`js/main.js` carga los proyectos desde `data/proyectos.json` y construye sus tarjetas de forma accesible.
+La página de proyectos permite filtrar por tecnología sin recargar y muestra el número de resultados.
+El botón de tema recuerda la preferencia en `localStorage` y, si no hay una, sigue la preferencia del sistema.
+El formulario de contacto valida cada campo con mensajes accesibles antes de mostrar que el mensaje está listo.
 

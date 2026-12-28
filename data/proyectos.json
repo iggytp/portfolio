@@ -1,0 +1,98 @@
+[
+  {
+    "id": "tfg-gaia",
+    "titulo": "TFG: Clasificación Estelar con ML (Gaia DR3)",
+    "anio": 2025,
+    "tec": ["python", "scikit-learn", "machine-learning", "adql"],
+    "destacado": true,
+    "enlace": "https://github.com/iggytp/TFG",
+    "textoEnlace": "Ver repositorio en GitHub",
+    "descripcion": "Trabajo de Fin de Grado que evalúa algoritmos de aprendizaje automático para clasificar estrellas a partir de datos de la misión Gaia.",
+    "imagen": "img/proyecto-gaia.png",
+    "textoAlternativo": "Matriz de confusión de algoritmos de clasificación de estrellas"
+  },
+  {
+    "id": "energia-aruba",
+    "titulo": "Modelado de Energía Solar",
+    "anio": 2026,
+    "tec": ["machine-learning", "python", "selenium"],
+    "destacado": false,
+    "enlace": "contacto.html",
+    "textoEnlace": "Consultar el proyecto",
+    "descripcion": "Análisis predictivo de generación de energía solar en Aruba para estimar el rendimiento energético.",
+    "imagen": "img/proyecto-solar.png",
+    "textoAlternativo": "Paneles solares instalados en la región de Aruba"
+  },
+  {
+    "id": "mercados-financieros",
+    "titulo": "Predicción de mercados financieros",
+    "anio": 2024,
+    "tec": ["python", "pandas", "analisis-datos"],
+    "destacado": false,
+    "enlace": "contacto.html",
+    "textoEnlace": "Consultar el análisis",
+    "descripcion": "Análisis de datos para predecir movimientos y tendencias en mercados financieros mediante modelos estadísticos y visualización.",
+    "imagen": "img/proyecto-financiero.png",
+    "textoAlternativo": "Gráficos de predicción de precios y tendencias financieras"
+  },
+  {
+    "id": "pipeline-civitatis",
+    "titulo": "Pipeline de Mapeo Geográfico (España)",
+    "anio": 2025,
+    "tec": ["sql", "python", "data-engineering"],
+    "destacado": false,
+    "enlace": "contacto.html",
+    "textoEnlace": "Consultar el pipeline geográfico",
+    "descripcion": "Pipeline para relacionar ubicaciones y puntos de interés de España con su provincia y comunidad autónoma, optimizando los datos para su análisis.",
+    "imagen": "img/proyecto-pipeline.webp",
+    "textoAlternativo": "Diagrama de flujo del pipeline de datos geográficos"
+  },
+  {
+    "id": "dashboard-civitatis",
+    "titulo": "Dashboard de Decisión para Comité Ejecutivo",
+    "anio": 2026,
+    "tec": ["cursor", "visualizacion-datos", "business-intelligence", "sql"],
+    "destacado": false,
+    "enlace": "contacto.html",
+    "textoEnlace": "Consultar el dashboard",
+    "descripcion": "Dashboard analítico e interactivo para seguir KPIs, OKRs y métricas clave, facilitando la toma de decisiones estratégicas.",
+    "imagen": "img/proyecto-dashboard.avif",
+    "textoAlternativo": "Vista general del panel interactivo de métricas de negocio"
+  },
+  {
+    "id": "simulacion-multisim",
+    "titulo": "Análisis y Simulación de Circuitos",
+    "anio": 2026,
+    "tec": ["multisim", "diseno-circuitos"],
+    "destacado": false,
+    "enlace": "contacto.html",
+    "textoEnlace": "Consultar la simulación",
+    "descripcion": "Simulación de redes y filtros RC con equivalentes de Thévenin para validar cálculos teóricos en el entorno universitario.",
+    "imagen": "img/proyecto-multisim.png",
+    "textoAlternativo": "Esquemático de un circuito electrónico con amplificadores operacionales"
+  },
+  {
+    "id": "diseno-penpot",
+    "titulo": "Prototipado Interactivo UI/UX",
+    "anio": 2026,
+    "tec": ["penpot", "diseno-ui-ux"],
+    "destacado": false,
+    "enlace": "contacto.html",
+    "textoEnlace": "Consultar el prototipo UI/UX",
+    "descripcion": "Diseño de wireframes y flujos de navegación para aplicaciones e interfaces web con la herramienta de código abierto Penpot.",
+    "imagen": "img/proyecto-penpot.png",
+    "textoAlternativo": "Wireframes vectorizados para la interfaz de una aplicación"
+  },
+  {
+    "id": "portfolio-personal",
+    "titulo": "Portfolio personal interactivo",
+    "anio": 2026,
+    "tec": ["html", "css", "js"],
+    "destacado": false,
+    "enlace": "index.html",
+    "textoEnlace": "Visitar el inicio del portfolio",
+    "descripcion": "Portfolio web accesible y adaptable, con proyectos cargados desde JSON, filtros por tecnología y tema claro u oscuro persistente.",
+    "imagen": "img/og-inicio.jpeg",
+    "textoAlternativo": "Vista previa del portfolio personal"
+  }
+]
